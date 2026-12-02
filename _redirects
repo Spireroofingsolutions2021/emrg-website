@@ -1,0 +1,14 @@
+# old Squarespace pages -> new site
+/home                 /                                     301
+/blog                 /services/water-damage-restoration/   301
+/blog/*               /services/water-damage-restoration/   301
+/sgdf72j9d1           /services/                            301
+/gsj38dfs29           /services/                            301
+/ws6fj3k6px           /services/                            301
+/about                /the-emrg-standard/                   301
+/about-us             /the-emrg-standard/                   301
+/contact-us           /contact/                             301
+/water-damage         /services/water-damage-restoration/   301
+/fire-damage          /services/fire-smoke-damage-restoration/ 301
+/storm-damage         /services/storm-impact-damage/        301
+/mold-remediation     /services/                            301
